@@ -1,0 +1,13 @@
+Kestrel continuous repeat
+Job KR-10. The shop repeats this tile across and down. Inspect both faces. Reject any run of four equal bits in a row or column, including runs across either repeat boundary. Preserve each individual row sum and column sum in a repair. Minimize the number of cell flips.
+
+0110010101
+1001001110
+0101110010
+1001101010
+1110010001
+0001101101
+1010011010
+0011010011
+1100101100
+0110100101

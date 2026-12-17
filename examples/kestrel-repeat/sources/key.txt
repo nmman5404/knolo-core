@@ -1,0 +1,2 @@
+Kestrel notation
+Read each drawdown from the top left. Rows represent successive weft picks, columns represent successive warp ends. One means warp visible on the front, zero means weft visible on the front. A run in a row follows a weft yarn. A run in a column follows a warp yarn. Inspect both faces, so count runs of either bit. The limit is a fictional shop requirement for this sample. It is not general textile advice.
